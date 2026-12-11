@@ -1,0 +1,16 @@
+{
+  "build": "e693-2eb796",
+  "stack": [
+    "javascript",
+    "lua",
+    "go",
+    "bash"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 314,
+  "rev": "n26n-6642"
+}
